@@ -1,0 +1,57 @@
+{
+	"name": "pi-system-prompt-switcher",
+	"version": "0.1.0",
+	"description": "Switch active Pi system prompt from ~/.pi/agent/systems and reload on swap",
+	"type": "module",
+	"exports": "./index.ts",
+	"author": "drsh4dow <daniel.morettiv@gmail.com> (https://codeberg.org/drsh4dow)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://codeberg.org/drsh4dow/pi-system-prompt-switcher.git"
+	},
+	"bugs": {
+		"url": "https://codeberg.org/drsh4dow/pi-system-prompt-switcher/issues"
+	},
+	"homepage": "https://codeberg.org/drsh4dow/pi-system-prompt-switcher#readme",
+	"scripts": {
+		"check": "biome check .",
+		"check:fix": "biome check --write .",
+		"test": "bun test",
+		"typecheck": "bunx tsc --noEmit"
+	},
+	"keywords": [
+		"pi-package",
+		"pi",
+		"system-prompt",
+		"prompt",
+		"reload",
+		"extension"
+	],
+	"files": [
+		"extensions",
+		"index.ts",
+		"README.md"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions/system-prompt-switcher.ts"
+		]
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.14",
+		"@mariozechner/pi-ai": "^0.72.1",
+		"@mariozechner/pi-coding-agent": "^0.72.1",
+		"@mariozechner/pi-tui": "^0.72.1",
+		"@types/bun": "^1.3.13",
+		"typescript": "^6.0.3"
+	},
+	"peerDependencies": {
+		"@mariozechner/pi-ai": "*",
+		"@mariozechner/pi-coding-agent": "*",
+		"@mariozechner/pi-tui": "*"
+	},
+	"trustedDependencies": [
+		"koffi",
+		"protobufjs"
+	]
+}
